@@ -14,30 +14,30 @@
     "dash": true
   },
   "dependencies": {
-    "@ai-sdk/react": "^4.0.184",
+    "@ai-sdk/react": "^4.0.189",
     "@cloudflare/ai-chat": "^0.12.3",
-    "@cloudflare/kumo": "^2.19.0",
+    "@cloudflare/kumo": "^2.19.1",
     "@phosphor-icons/react": "^2.1.10",
     "@tailwindcss/postcss": "^4.3.5",
     "@xyflow/react": "^13.0.3",
-    "agents": "^0.34.0",
-    "ai": "^7.0.179",
+    "agents": "^0.34.1",
+    "ai": "^7.0.184",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "10.1.0"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "1.20.18",
+    "@opennextjs/cloudflare": "1.20.19",
     "@types/node": "24.19.2",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-next": "16.4.6",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "tailwindcss": "^4.3.5",
     "typescript": "7.0.2",
-    "wrangler": "^4.148.0"
+    "wrangler": "^4.169.0"
   },
   "scripts": {
     "build": "next build",
