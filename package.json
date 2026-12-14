@@ -14,30 +14,30 @@
     "dash": true
   },
   "dependencies": {
-    "@ai-sdk/react": "^4.0.196",
-    "@cloudflare/ai-chat": "^0.12.4",
-    "@cloudflare/kumo": "^2.19.1",
+    "@ai-sdk/react": "^4.0.201",
+    "@cloudflare/ai-chat": "^0.12.6",
+    "@cloudflare/kumo": "^2.20.0",
     "@phosphor-icons/react": "^2.1.10",
     "@tailwindcss/postcss": "^4.3.5",
-    "@xyflow/react": "^13.0.3",
-    "agents": "^0.35.0",
-    "ai": "^7.1.1",
-    "next": "16.5.0",
+    "@xyflow/react": "^13.1.0",
+    "agents": "^0.36.0",
+    "ai": "^7.1.5",
+    "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "10.1.0"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "1.20.20",
-    "@types/node": "26.6.11",
+    "@opennextjs/cloudflare": "1.21.0",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "eslint": "10.16.0",
-    "eslint-config-next": "16.5.0",
-    "postcss": "8.5.34",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.1",
+    "postcss": "8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "7.0.2",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   },
   "scripts": {
     "build": "next build",
