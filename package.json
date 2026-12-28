@@ -14,14 +14,14 @@
     "dash": true
   },
   "dependencies": {
-    "@ai-sdk/react": "^4.0.211",
+    "@ai-sdk/react": "^4.0.216",
     "@cloudflare/ai-chat": "^0.13.0",
     "@cloudflare/kumo": "^2.22.0",
     "@phosphor-icons/react": "^2.1.10",
     "@tailwindcss/postcss": "^4.3.5",
     "@xyflow/react": "^13.1.0",
-    "agents": "^0.37.1",
-    "ai": "^7.1.15",
+    "agents": "^0.38.1",
+    "ai": "^7.1.20",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -37,7 +37,7 @@
     "postcss": "8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "7.1.2",
-    "wrangler": "^4.176.0"
+    "wrangler": "^4.177.0"
   },
   "scripts": {
     "build": "next build",
